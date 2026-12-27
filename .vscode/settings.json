@@ -1,0 +1,7 @@
+{
+    "folder-color.pathColors": [],
+    "terminal.integrated.env.windows": {
+        "PATH": "${workspaceFolder}\\node_modules\\.bin;${env:PATH}"
+    },
+    "react-native.packager.port": 8081
+}
