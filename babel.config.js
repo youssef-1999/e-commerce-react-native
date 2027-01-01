@@ -15,5 +15,7 @@ module.exports = {
         },
       },
     ],
+    // Required by react-native-reanimated 4. Must stay last in the list.
+    'react-native-worklets/plugin',
   ],
 };
